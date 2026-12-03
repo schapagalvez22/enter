@@ -1,0 +1,312 @@
+/* =========================
+   MI PALETA DE COLORES
+   =========================
+   Primario:    #AD0C00
+   Secundario:  #B06D00
+   Fondo:       #000000
+   Texto:       #FFFFFF
+   ========================= */
+
+
+
+*{
+   
+    box-sizing: border-box;
+  font-family:  sans-serif, "inter";
+  font-optical-sizing: auto;
+
+  color: #FFFFFF;
+}
+
+ main {
+    padding: 20px;
+    background-color: #000000;
+ }
+
+
+header {
+    display: flex;
+    flex-direction: row;
+    font-size: 32px;
+    padding: 10px 20px;
+    background-color: #AD0C00;
+    height: 100px; 
+  
+}
+
+#cabecera_header {
+    display: flex;
+    flex-direction: center;
+    align-items: center;   /* Centrar horizontalmente */
+    justify-content: space-between; /* Centrar verticalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    padding: 20px;   /* Espacio interno */
+   
+    width: 80%;
+    margin: 0 auto;
+}
+
+#header_titulo {
+    
+    margin-bottom: 20px;
+    text-align: left;
+    font-family: "League Gothic", sans-serif;
+    width: 100%;
+    
+}
+
+
+nav {
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: end; 
+}
+
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 10px;
+    
+}
+
+nav a:hover {
+    color: #000000;
+    text-decoration: none;
+    font-size: 42px;
+}
+
+
+ #container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Centrar horizontalmente */
+    justify-content: center; /* Centrar verticalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    padding: 20px;   
+    background-color: #000000;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#perfil {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    }
+
+#foto {
+   
+    margin-right: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 200px;
+}
+
+#informacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* Centrar horizontalmente */
+    justify-content: center; /* Centrar verticalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    padding: 20px;   /* Espacio interno */
+    background-color: #000000;
+    width: 80%;
+    margin: 0 auto;
+}    
+
+/* =========================
+   ESTILOS DE HOBBY
+   ========================= */
+ 
+#titulo_hobby {
+  
+    align-items: left;   /* Centrar horizontalmente */
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    width: 100%;
+    background-color: #B06D00;
+    border-radius: 25px;
+    padding: 10px;
+    font-size: 40px; /* Tamaño de fuente */
+}
+
+#seccion_hobby {
+    display: flex;
+    flex-direction: row;
+
+}
+
+#imagenes_hobby {
+    display: flex;
+    flex-direction: row; /* Cambia a "row" para alinear horizontalmente */
+    justify-content: space-evenly; /* Centrar horizontalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    width: 100%;
+    flex-wrap: wrap; /* Permite que las imágenes se ajusten a la siguiente línea si no caben */
+
+}
+
+div #imagenes_hobby img {
+    max-width: 35%;
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+div#seccion_hobby ul li {
+    
+    list-style-type: none; /* Elimina los puntos de la lista */
+    padding-left: 0px; /* Agrega un poco de espacio a la izquierda */
+    margin: 0; /* Elimina el margen predeterminado */
+    font-size: 30px; /* Ajusta el tamaño de fuente según tus necesidades */
+    line-height: 2.5; /* Ajusta el espaciado entre líneas según tus necesidades */
+}
+
+div#imagenes_hobby img:hover {
+    transform: scale(1.5); /* Aumenta el tamaño al 105% */
+    transition: transform 0.3s ease; /* Transición suave */
+}
+
+
+#lista_hobby {
+    display: flex;
+    flex-direction: column;
+    align-items: left;   /* Centrar horizontalmente */
+    justify-content: center; /* Centrar verticalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    padding: 20px;   /* Espacio interno */
+    background-color: #000000;
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   ESTILOS DE COMIDAS
+   ========================= */
+
+#titulo_comidas {
+  
+    align-items: left;   /* Centrar horizontalmente */
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    width: 100%;
+     background-color: #B06D00;
+    border-radius: 25px;
+    padding: 10px;
+    font-size: 40px; /* Tamaño de fuente */
+}
+
+
+#seccion_comidas {
+    display: flex;
+    flex-direction: row;
+
+}
+
+#imagenes_comidas {
+    display: flex;
+    flex-direction: row; /* Cambia a "row" para alinear horizontalmente */
+    justify-content: space-evenly; /* Centrar horizontalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    width: 100%;
+    flex-wrap: wrap; /* Permite que las imágenes se ajusten a la siguiente línea si no caben */
+
+}
+
+div #imagenes_comidas img {
+    max-width: 35%;
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+div#seccion_comidas ul li {
+    
+    list-style-type: none; /* Elimina los puntos de la lista */
+    padding-left: 0px; /* Agrega un poco de espacio a la izquierda */
+    margin: 0; /* Elimina el margen predeterminado */
+    font-size: 30px; /* Ajusta el tamaño de fuente según tus necesidades */
+    line-height: 2.5; /* Ajusta el espaciado entre líneas según tus necesidades */
+}
+
+div#imagenes_comidas img:hover {
+    transform: scale(1.5); /* Aumenta el tamaño al 105% */
+    transition: transform 0.3s ease; /* Transición suave */
+}   
+ 
+
+#lista_comidas {
+    display: flex;
+    flex-direction: column;
+    align-items: left;   /* Centrar horizontalmente */
+    justify-content: center; /* Centrar verticalmente */
+    gap: 20px;      /* Espacio entre elementos */
+    padding: 20px;   /* Espacio interno */
+    background-color: #000000;
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   ESTILOS DE VOLVER ARRIBA
+   ========================= */
+
+#volver_arriba {
+    display: flex;
+    justify-content: right; /* Centrar horizontalmente */
+    margin-top: 20px; /* Espacio superior */
+}
+
+/* =========================
+   ESTILOS DE FOOTER
+   ========================= */
+
+
+ footer {
+    padding: 10px 20px;
+    background-color: #AD0C00;
+    text-align: center;
+ }
+
+
+
+/* =========================
+   ESTILOS DE H, P, IMG
+   ========================= */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+ }
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: "League Gothic", sans-serif; 
+}
+
+h2 {
+   
+    text-decoration: none; /* Eliminar subrayado */
+    font-size: 60px; /* Tamaño de fuente */
+    padding: 0px; /* Espacio interno */
+    margin-bottom: 0px; /* Espacio inferior */
+}
+p {
+    font-size: 16px;
+    line-height: 1.5; /* Espaciado entre líneas */
+    margin-bottom: 20px; /* Espacio inferior */
+    padding: 0px; /* Espacio interno */
+}
+
+
