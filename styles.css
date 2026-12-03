@@ -30,7 +30,8 @@ header {
     font-size: 32px;
     padding: 10px 20px;
     background-color: #AD0C00;
-    height: 100px; 
+    height: 100px;
+   
   
 }
 
@@ -44,6 +45,7 @@ header {
    
     width: 80%;
     margin: 0 auto;
+    
 }
 
 #header_titulo {
@@ -61,6 +63,7 @@ nav {
     flex-direction: row; 
     align-items: center;
     justify-content: end; 
+   
 }
 
 
@@ -95,6 +98,7 @@ nav a:hover {
     flex-direction: row;
     margin-bottom: 20px;
     margin-top: 20px;
+    height: 100vh;
     }
 
 #foto {
