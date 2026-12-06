@@ -1,357 +1,319 @@
-/* =========================
-   MI PALETA DE COLORES
-   =========================
-   Primario:    #AD0C00
-   Secundario:  #B06D00
-   Fondo:       #000000
-   Texto:       #FFFFFF
-   ========================= */
-
-
-
-*{
-   
+* {
     box-sizing: border-box;
-  font-family:  sans-serif, "inter";
-  font-optical-sizing: auto;
-
-  color: #FFFFFF;
+    color: #FFFFFF;
+    font-family: sans-serif, "inter";
+    font-optical-sizing: auto;
 }
 
 html {
-    scroll-behavior: smooth; /* Habilitar desplazamiento suave */
-    font-size: 16px; /* Tamaño de fuente base */
+    scroll-behavior: smooth;
+    font-size: 16px;
 }
 
- main {
-    padding: 20px;
+body {
+    margin: 0;
     background-color: #000000;
- }
+}
 
+main {
+    padding: 1.25rem;
+    background-color: #000000;
+}
 
 header {
-    display: flex; /* Habilitar Flexbox */
-    align-items: center; /* Centrar verticalmente */    
-    flex-direction: row; /* Alinear elementos en una fila */
-    font-size: 32px;
-    padding: 10px 20px;
+    min-height: 6.25rem;
+    padding: 0.75rem 1.25rem;
     background-color: #AD0C00;
-    height: 100px;
-   
-  
 }
 
 #cabecera_header {
     display: flex;
-    flex-direction: center;
-    align-items: center;   /* Centrar horizontalmente */
-    justify-content: space-between; /* Centrar verticalmente */
-    gap: 20px;      /* Espacio entre elementos */
-    padding: 20px;   /* Espacio interno */
-   
-    width: 80%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 75rem;
     margin: 0 auto;
-    
 }
 
 #header_titulo {
-    
-    margin-bottom: 20px;
-    text-align: left;
-    font-family: "League Gothic", sans-serif;
     width: 100%;
-    
+    margin: 0;
+    text-align: left;
 }
-
 
 nav {
     display: flex;
-    flex-direction: row; 
     align-items: center;
-    justify-content: end; 
-    
+    justify-content: flex-end;
+    gap: 1.25rem;
 }
-
 
 nav a {
     color: #FFFFFF;
+    font-size: 1.125rem;
     text-decoration: none;
-    margin: 0 10px;
-    
 }
 
-nav a:hover {
-    color: #000000;
-    text-decoration: none;
-    font-size: 42px;
-}
-
-
- #container {
+#container {
     display: flex;
     flex-direction: column;
-    align-items: center;   /* Centrar horizontalmente */
-    justify-content: center; /* Centrar verticalmente */
-    gap: 20px;      /* Espacio entre elementos */
-    padding: 20px;   
-    background-color: #000000;
-    width: 80%;
+    align-items: center;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 75rem;
     margin: 0 auto;
 }
 
 #perfil {
     display: flex;
-    flex-direction: row;
-    margin-bottom: 20px;
-    margin-top: 20px;
-    height: 100vh;
-    }
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    min-height: 70vh;
+    margin: 1.25rem 0;
+}
 
 #foto {
-   align-items: center;
-    margin-right: 20px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    width: 50%;
+    flex: 1 1 45%;
+    min-width: 0;
 }
 
 #informacion {
     display: flex;
+    flex: 1 1 55%;
     flex-direction: column;
-    align-items: center;   /* Centrar horizontalmente */
-    justify-content: center; /* Centrar verticalmente */
-    
-    padding: 20px;   /* Espacio interno */
-    
-    width: 80%;
-    margin: 0 auto;
-}    
-
-/* =========================
-   ESTILOS DE HOBBY
-   ========================= */
- 
-#titulo_hobby {
-  
-    align-items: left;   /* Centrar horizontalmente */
-    margin-bottom: 20px;
-    margin-top: 20px;
-    margin-left: 20px;
-    margin-right: 20px;
+    align-items: center;
+    justify-content: center;
     width: 100%;
-    background-color: #B06D00;
-    border-radius: 25px;
-    padding: 10px;
-    font-size: 40px; /* Tamaño de fuente */
+    margin: 0 auto;
+    padding: 1.25rem;
+    text-align: center;
 }
 
-#seccion_hobby {
-    display: flex;
-    flex-direction: row;
+#titulo_hobby,
+#titulo_comidas {
+    width: 100%;
+    margin: 1.25rem 0;
+    padding: 0.75rem 1rem;
+    border-radius: 1.25rem;
+    background-color: #B06D00;
+    font-size: 2.25rem;
+}
 
+#seccion_hobby,
+#seccion_comidas {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    width: 100%;
+}
+
+#lista_hobby,
+#lista_comidas {
+    display: flex;
+    flex: 0 0 32%;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.25rem;
+    background-color: #000000;
+}
+
+#seccion_hobby ul,
+#seccion_comidas ul {
+    margin: 0;
+    padding: 0;
+}
+
+#seccion_hobby ul li,
+#seccion_comidas ul li {
+    list-style: none;
+    font-size: 1.5rem;
+    line-height: 1.8;
 }
 
 #imagenes_hobby {
     display: flex;
-    flex-direction: row; /* Cambia a "row" para alinear horizontalmente */
-    justify-content: space-evenly; /* Centrar horizontalmente */
-    gap: 20px;      /* Espacio entre elementos */
+    flex: 1 1 68%;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 1rem;
     width: 100%;
-    flex-wrap: wrap; /* Permite que las imágenes se ajusten a la siguiente línea si no caben */
-
 }
 
-div #imagenes_hobby img {
-    max-width: 35%;
+#imagenes_hobby img {
+    width: calc(50% - 0.5rem);
+    max-width: 18rem;
     height: auto;
-    border-radius: 25px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 1.25rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2);
 }
-
-div#seccion_hobby ul li {
-    
-    list-style-type: none; /* Elimina los puntos de la lista */
-    padding-left: 0px; /* Agrega un poco de espacio a la izquierda */
-    margin: 0; /* Elimina el margen predeterminado */
-    font-size: 30px; /* Ajusta el tamaño de fuente según tus necesidades */
-    line-height: 2.5; /* Ajusta el espaciado entre líneas según tus necesidades */
-}
-
-div#imagenes_hobby img:hover {
-    transform: scale(1.5); /* Aumenta el tamaño al 105% */
-    transition: transform 0.3s ease; /* Transición suave */
-}
-
-
-#lista_hobby {
-    display: flex;
-    flex-direction: column;
-    align-items: left;   /* Centrar horizontalmente */
-    justify-content: center; /* Centrar verticalmente */
-    gap: 20px;      /* Espacio entre elementos */
-    padding: 20px;   /* Espacio interno */
-    background-color: #000000;
-    width: 80%;
-    margin: 0 auto;
-}
-
-
-/* =========================
-   ESTILOS DE COMIDAS
-   ========================= */
-
-#titulo_comidas {
-  
-    align-items: left;   /* Centrar horizontalmente */
-    margin-bottom: 20px;
-    margin-top: 20px;
-    margin-left: 20px;
-    margin-right: 20px;
-    width: 100%;
-     background-color: #B06D00;
-    border-radius: 25px;
-    padding: 10px;
-    font-size: 40px; /* Tamaño de fuente */
-}
-
-
-#seccion_comidas {
-    display: flex;
-    flex-direction: row;
-
-}
-
-#imagenes_comidas {
-    display: flex;
-    flex-direction: row; /* Cambia a "row" para alinear horizontalmente */
-    justify-content: space-evenly; /* Centrar horizontalmente */
-    gap: 20px;      /* Espacio entre elementos */
-    width: 100%;
-    flex-wrap: wrap; /* Permite que las imágenes se ajusten a la siguiente línea si no caben */
-
-}
-
-div #imagenes_comidas img {
-    max-width: 35%;
-    height: auto;
-    border-radius: 25px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-div#seccion_comidas ul li {
-    
-    list-style-type: none; /* Elimina los puntos de la lista */
-    padding-left: 0px; /* Agrega un poco de espacio a la izquierda */
-    margin: 0; /* Elimina el margen predeterminado */
-    font-size: 30px; /* Ajusta el tamaño de fuente según tus necesidades */
-    line-height: 2.5; /* Ajusta el espaciado entre líneas según tus necesidades */
-}
-
-div#imagenes_comidas img:hover {
-    transform: scale(1.5); /* Aumenta el tamaño al 105% */
-    transition: transform 0.3s ease; /* Transición suave */
-}   
- 
-
-#lista_comidas {
-    display: flex;
-    flex-direction: column;
-    align-items: left;   /* Centrar horizontalmente */
-    justify-content: center; /* Centrar verticalmente */
-    gap: 20px;      /* Espacio entre elementos */
-    padding: 20px;   /* Espacio interno */
-    background-color: #000000;
-    width: 80%;
-    margin: 0 auto;
-}
-
-
-/* =========================
-   ESTILOS DE VOLVER ARRIBA
-   ========================= */
 
 #volver_arriba {
     display: flex;
-    justify-content: right; /* Centrar horizontalmente */
-    margin-top: 20px; /* Espacio superior */
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 75rem;
+    margin: 1.25rem auto;
 }
 
-/* =========================
-   ESTILOS DE FOOTER
-   ========================= */
-
-
- footer {
-    padding: 10px 20px;
+footer {
+    padding: 1rem 1.25rem;
     background-color: #AD0C00;
     text-align: center;
- }
-
-
-
-/* =========================
-   ESTILOS DE H, P, IMG
-   ========================= */
+}
 
 img {
+    display: block;
     max-width: 100%;
     height: auto;
-    border-radius: 25px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
- }
+    border-radius: 1.25rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2);
+}
 
 h1 {
-    font-size: 40px;
-    margin-bottom: 20px;
-    font-family: "League Gothic", sans-serif; 
+    margin: 0;
+    font-family: "League Gothic", sans-serif;
+    font-size: 2.5rem;
 }
 
 h2 {
-   
-    text-decoration: none; /* Eliminar subrayado */
-    font-size: 4rem; /* Tamaño de fuente */
-    padding: 0px; /* Espacio interno */
-    margin-bottom: 0px; /* Espacio inferior */
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 3rem;
 }
+
 p {
-    font-size: 2rem;
-    line-height: 1.5; /* Espaciado entre líneas */
-    margin: 0px; /* Espacio inferior */
-    padding: 0px; /* Espacio interno */
+    margin: 0;
+    padding: 0;
+    font-size: 1.25rem;
+    line-height: 1.5;
 }
 
+a:focus-visible {
+    outline: 0.125rem solid #FFFFFF;
+    outline-offset: 0.25rem;
+}
 
-
-/* =========================
-   ESTILOS DE RESPONSIVE DESIGN
-   ========================= */
-
-@media (max-width: 500px) {
-    #cabecera_header {
-        flex-direction: column; /* Cambiar a columna en pantallas pequeñas */
-        align-items: center; /* Centrar horizontalmente */
-        justify-content: center; /* Centrar verticalmente */
-    }
-    
-    nav {
-        flex-direction: column; /* Cambiar a columna en pantallas pequeñas */
-        align-items: center; /* Centrar horizontalmente */
-        justify-content: center; /* Centrar verticalmente */
-    }
-    
-    #perfil {
-        flex-direction: column; /* Cambiar a columna en pantallas pequeñas */
-        align-items: center; /* Centrar horizontalmente */
-        justify-content: center; /* Centrar verticalmente */
-    }
-    
-    #imagenes_hobby, #imagenes_comidas {
-        flex-direction: column; /* Cambiar a columna en pantallas pequeñas */
-        align-items: center; /* Centrar horizontalmente */
-        justify-content: center; /* Centrar verticalmente */
+@media (hover: hover) and (min-width: 601px) {
+    nav a:hover {
+        color: #000000;
     }
 
+    #imagenes_hobby img:hover {
+        transform: scale(1.04);
+        transition: transform 0.3s ease;
+    }
+}
+
+@media (max-width: 600px) {
     html {
-        font-size: 5px; /* Reducir tamaño de fuente en pantallas pequeñas */
-    }    
-}
+        font-size: 16px;
+    }
 
+    main {
+        padding: 1rem;
+    }
+
+    header {
+        padding: 1rem;
+    }
+
+    #cabecera_header {
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 0;
+    }
+
+    #header_titulo {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem 1.25rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+    }
+
+    #perfil {
+        flex-direction: column;
+        gap: 1rem;
+        min-height: 0;
+        margin: 0.5rem 0 1rem;
+    }
+
+    #foto,
+    #informacion {
+        flex-basis: auto;
+        width: 100%;
+    }
+
+    #foto img {
+        width: 100%;
+        max-height: 24rem;
+        object-fit: cover;
+    }
+
+    #informacion {
+        padding: 0.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    #titulo_hobby,
+    #titulo_comidas {
+        margin: 0.75rem 0;
+        font-size: 1.75rem;
+    }
+
+    #seccion_hobby,
+    #seccion_comidas {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    #lista_hobby,
+    #lista_comidas {
+        flex-basis: auto;
+        padding: 0.5rem;
+    }
+
+    #seccion_hobby ul li,
+    #seccion_comidas ul li {
+        font-size: 1.125rem;
+        line-height: 1.6;
+    }
+
+    #imagenes_hobby {
+        flex-basis: auto;
+        gap: 0.75rem;
+    }
+
+    #imagenes_hobby img {
+        width: calc(50% - 0.375rem);
+    }
+
+    #volver_arriba {
+        margin: 1rem auto;
+    }
+
+    footer p {
+        font-size: 0.875rem;
+    }
+}

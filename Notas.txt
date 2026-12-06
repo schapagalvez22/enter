@@ -27,14 +27,15 @@ flex-wrap: wrap; /*que esta intrusion¿?*/
 */
 
 */
-viewport size altura: vh (height: 100vh;)
+para que ocupe todo la altura, como hero
+viewport size altura: vh (height: 100vh;) 
 vW: 
 
 em = 2em, 4em
 tamaño de la letra= 2em*20px = 40px
 
 
-USAR MAS REM
+USAR MAS REM (recomendable)
 rem:    5rem
 tamaño letra= 5 rem * 16px = 32px                                   
 
